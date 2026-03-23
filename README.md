@@ -15,68 +15,33 @@
 
 ## 🚀 About Me
 
-- 🔭 **Currently working on:** Food Vision app
-- 🌱 **Learning:** Flask, Transfer Learning
+- 🔭 **Currently working on:** MedQA
+- 🌱 **Learning:** LangChain, LLMs
 - 👯 **Looking to collaborate on:** Innovative AI/ML projects
 - 💬 **Ask me about:** Deep Learning, Data Science, or Machine Learning
 - ⚡ **Fun fact:** I can spend hours even on silly things ^_^
 
 ## 🛠️ Technical Skills
 
-### Programming & Data Analysis
-
-<a href="https://docs.python.org/3/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-</a>
-&nbsp; 
-<a href="https://docs.oracle.com/en/java/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
-</a>
-&nbsp; 
-<a href="https://pandas.pydata.org/docs/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40"/>
-</a>
-&nbsp; 
-<a href="https://numpy.org/doc/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="40" height="40"/>
-</a>
-&nbsp; 
-<a href="https://scikit-learn.org/stable/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn" width="40" height="40"/>
-</a>
-
-### Deep Learning
-
-<a href="https://www.tensorflow.org/api_docs" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="40" height="40"/>
-</a>
-&nbsp; 
-<a href="https://keras.io/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" alt="Keras" width="40" height="40"/>
-</a>
-&nbsp; 
-<a href="https://docs.opencv.org/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" alt="OpenCV" width="40" height="40"/>
-</a>
-
-### Tools & Platforms
-
-<a href="https://docs.aws.amazon.com/" target="_blank" style="text-decoration: none;">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" width="40" height="40"/>
-</a>
-&nbsp; 
-<a href="https://git-scm.com/doc" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
-</a>
-&nbsp; 
-<a href="https://docs.streamlit.io/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" alt="Streamlit" width="40" height="40"/>
-</a>
+* **Programming Languages:** Python, Java
+* **Generative AI & NLP:** Retrieval-Augmented Generation (RAG), Large Language Models (LLMs), Prompt Engineering, Text Embeddings
+* **Machine/Deep Learning:** Supervised & Unsupervised Learning, CNNs, Computer Vision, Feature Engineering
+* **AI/ML Libraries:** LangChain, FAISS, HuggingFace, RAGAS, TensorFlow, Keras, Scikit-learn, Pandas, NumPy
+* **Web Frameworks & Deployment:** Streamlit, Flask, Vercel, Hugging Face Spaces
+* **Developer Tools & Cloud:** GitHub, AWS (EC2, Beanstalk), Groq Cloud
 
 ## 🔥 Featured Projects
+### [MedQA: RAG-powered medical Q&A grounded in NIH MedQuAD sources](https://huggingface.co/spaces/iamAkshat/MedQA-RAG-assistant)
+* Architected a Retrieval-Augmented Generation (RAG) system to deliver factually grounded medical answers, indexing over 16,400 NIH-verified QA pairs using local HuggingFace embeddings.
+* Engineered a custom "zero-guessing" safety layer utilizing a FAISS cosine similarity threshold of 0.70, successfully mitigating LLM hallucinations by triggering hard fallbacks on unverified context.
+* Quantified system reliability via the RAGAS evaluation framework, proving a 26% relative improvement in answer faithfulness over a baseline LLM, and deployed the full-stack Streamlit UI to Hugging Face Spaces.
 
-### [Predicting the Sale Price of Bulldozers using Machine Learning](https://github.com/AkshatJ24/Bulldozer-Price-Prediction)
-> Engineered and trained a Random Forest Regressor model to predict bulldozer sale prices, achieving a low Root Mean Squared Log Error (RMSLE) of 0.2473.
-- Utilized RandomizedSearchCV for hyperparameter tuning and conducted feature importance analysis to identify key price drivers.
-- Validated the model's practical utility by making accurate predictions on custom, real-world data from July 2024.
-- Technologies: Python, Scikit-Learn, Pandas, NumPy
+### [fashion-mnist-classifier-cnn: End-to-End AI Web App classifying Fashion MNIST images using a custom CNN, ONNX Runtime, and Flask.](https://fashion-mnist-classifier-cnn.vercel.app/)
+*  Developed a full-stack AI web application to classify clothing images in real-time, deploying a custom CNN model via a serverless Flask backend on Vercel.
+*  Optimized model portability and inference speed by converting the raw TensorFlow artifact to ONNX Runtime, successfully stripping training-specific layers for deterministic production results.
+*  Engineered a robust preprocessing pipeline with dynamic pixel inversion logic to resolve domain adaptation issues, ensuring high accuracy on real-world, white-background user uploads.
+
+### [Bulldozer Regression: Predicting the Sale Price of Bulldozers using Machine Learning](https://github.com/AkshatJ24/Bulldozer-Price-Prediction)
+* Engineered and trained a Random Forest Regressor model to predict bulldozer sale prices, achieving a low Root Mean Squared Log Error (RMSLE) of 0.2473.
+* Utilized RandomizedSearchCV for hyperparameter tuning and conducted feature importance analysis to identify key price drivers.
+* Validated the model's practical utility by making accurate predictions on custom, real-world data from July 2024.
