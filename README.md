@@ -15,8 +15,8 @@
 
 ## 🚀 About Me
 
-- 🔭 **Currently working on:** MedQA
-- 🌱 **Learning:** LangChain, LLMs
+- 🔭 **Currently worked on:** Customer Segmentation & Retention Analysis
+- 🌱 **Learning:** LangChain, LLMs, NLP
 - 👯 **Looking to collaborate on:** Innovative AI/ML projects
 - 💬 **Ask me about:** Deep Learning, Data Science, or Machine Learning
 - ⚡ **Fun fact:** I can spend hours even on silly things ^_^
@@ -31,10 +31,16 @@
 * **Developer Tools & Cloud:** GitHub, AWS (EC2, Beanstalk), Groq Cloud
 
 ## 🔥 Featured Projects
+
 ### [MedQA: RAG-powered medical Q&A grounded in NIH MedQuAD sources](https://huggingface.co/spaces/iamAkshat/MedQA-RAG-assistant)
 * Architected a Retrieval-Augmented Generation (RAG) system to deliver factually grounded medical answers, indexing over 16,400 NIH-verified QA pairs using local HuggingFace embeddings.
 * Engineered a custom "zero-guessing" safety layer utilizing a FAISS cosine similarity threshold of 0.70, successfully mitigating LLM hallucinations by triggering hard fallbacks on unverified context.
 * Quantified system reliability via the RAGAS evaluation framework, proving a 26% relative improvement in answer faithfulness over a baseline LLM, and deployed the full-stack Streamlit UI to Hugging Face Spaces.
+
+### [Customer Segmentation & Retention Analysis](https://telco-data-customer-analysis.streamlit.app/)
+* Segmented 7,043 customers into 3 behavioral clusters using K-Means (silhouette = 0.42); identified at-risk segment representing 53% of customers but 84.2% of predicted churn.
+* Built end-to-end churn prediction pipeline using Random Forest, achieving AUC-ROC of 0.84 and F1-score of 0.63; applied SHAP explainability to surface top 5 churn drivers.
+* Boosted churner recall from 69.8% → 81.6% by combining SMOTE oversampling with threshold optimization, outperforming Logistic Regression baseline by 16.9pp.
 
 ### [fashion-mnist-classifier-cnn: End-to-End AI Web App classifying Fashion MNIST images using a custom CNN, ONNX Runtime, and Flask.](https://fashion-mnist-classifier-cnn.vercel.app/)
 *  Developed a full-stack AI web application to classify clothing images in real-time, deploying a custom CNN model via a serverless Flask backend on Vercel.
