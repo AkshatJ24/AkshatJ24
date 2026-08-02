@@ -23,31 +23,31 @@
 
 ## 🛠️ Technical Skills
 
-* **Programming Languages:** Python, Java
+* **Programming Languages:** Python, Java, SQL
 * **Generative AI & NLP:** Retrieval-Augmented Generation (RAG), Large Language Models (LLMs), Prompt Engineering, Text Embeddings
-* **Machine/Deep Learning:** Supervised & Unsupervised Learning, CNNs, Computer Vision, Feature Engineering
-* **AI/ML Libraries:** LangChain, FAISS, HuggingFace, RAGAS, TensorFlow, Keras, Scikit-learn, Pandas, NumPy
+* **Machine Learning & Deep Learning:** Supervised & Unsupervised Learning, CNNs, Anomaly Detection (Isolation Forest), Computer Vision, Feature Engineering, Model Evaluation, Explainable AI (SHAP)
+* **AI/ML Libraries:** LangChain, FAISS, Hugging Face, RAGAS, TensorFlow, Keras, Scikit-learn, XGBoost, SMOTE, Pandas, NumPy
 * **Web Frameworks & Deployment:** Streamlit, Flask, Vercel, Hugging Face Spaces
-* **Developer Tools & Cloud:** GitHub, AWS (EC2, Beanstalk), Groq Cloud
+* **Developer Tools & Cloud:** Git, GitHub, AWS (EC2, Elastic Beanstalk), Groq Cloud, ONNX Runtime, MITRE ATT&CK Mapping
 
 ## 🔥 Featured Projects
 
-### [MedQA: RAG-powered medical Q&A grounded in NIH MedQuAD sources](https://huggingface.co/spaces/iamAkshat/MedQA-RAG-assistant)
-* Architected a Retrieval-Augmented Generation (RAG) system to deliver factually grounded medical answers, indexing over 16,400 NIH-verified QA pairs using local HuggingFace embeddings.
-* Engineered a custom "zero-guessing" safety layer utilizing a FAISS cosine similarity threshold of 0.70, successfully mitigating LLM hallucinations by triggering hard fallbacks on unverified context.
-* Quantified system reliability via the RAGAS evaluation framework, proving a 26% relative improvement in answer faithfulness over a baseline LLM, and deployed the full-stack Streamlit UI to Hugging Face Spaces.
+### [MedQA: Healthcare RAG Assistant](https://github.com/AkshatJ24/MedQA-RAG) | [Live Demo](https://huggingface.co/spaces/iamAkshat/MedQA-RAG-assistant)
+*Python, LangChain, FAISS, Groq, Streamlit, RAGAS*
+* Architected a Retrieval-Augmented Generation (RAG) system to deliver factually grounded medical answers, indexing 16,400+ NIH-verified QA pairs using local Hugging Face embeddings.
+* Engineered a custom safety layer using a FAISS cosine-similarity confidence threshold of 0.70, cutting LLM hallucinations by triggering hard fallbacks whenever retrieved context was unverified.
+* Validated system reliability with the RAGAS evaluation framework, demonstrating a 26% relative improvement in answer faithfulness over a baseline LLM, and deployed the full-stack Streamlit UI to Hugging Face Spaces for 5,000+ user queries.
 
-### [Customer Segmentation & Retention Analysis](https://telco-data-customer-analysis.streamlit.app/)
-* Segmented 7,043 customers into 3 behavioral clusters using K-Means (silhouette = 0.42); identified at-risk segment representing 53% of customers but 84.2% of predicted churn.
-* Built end-to-end churn prediction pipeline using Random Forest, achieving AUC-ROC of 0.84 and F1-score of 0.63; applied SHAP explainability to surface top 5 churn drivers.
-* Boosted churner recall from 69.8% → 81.6% by combining SMOTE oversampling with threshold optimization, outperforming Logistic Regression baseline by 16.9pp.
+### [RetainAI: Churn Prediction Engine](https://github.com/AkshatJ24/RetainAI-Customer-Segmentation-Churn-Prediction-Platform) | [Live Demo](https://retainai-churn-prediction-platform-3glvq.streamlit.app/)
+*Python, Scikit-learn, XGBoost, SHAP, Pandas*
+* Segmented 7,043 customers into 3 behavioral clusters using K-Means (silhouette score: 0.42), isolating an at-risk segment that represented 53% of customers but accounted for 84.2% of predicted churn.
+* Built an end-to-end churn prediction pipeline achieving 0.84 AUC-ROC and 0.63 F1-score, then applied SHAP explainability to surface and rank the top 5 drivers of customer churn.
+* Increased churner recall from 69.8% to 81.6% by combining SMOTE oversampling with decision-threshold optimization, outperforming a logistic regression baseline by 16.9 percentage points.
+* Designed and shipped an interactive Streamlit dashboard with animated KPIs and a custom SVG gauge to communicate model outputs to non-technical stakeholders.
 
-### [fashion-mnist-classifier-cnn: End-to-End AI Web App classifying Fashion MNIST images using a custom CNN, ONNX Runtime, and Flask.](https://fashion-mnist-classifier-cnn.vercel.app/)
-*  Developed a full-stack AI web application to classify clothing images in real-time, deploying a custom CNN model via a serverless Flask backend on Vercel.
-*  Optimized model portability and inference speed by converting the raw TensorFlow artifact to ONNX Runtime, successfully stripping training-specific layers for deterministic production results.
-*  Engineered a robust preprocessing pipeline with dynamic pixel inversion logic to resolve domain adaptation issues, ensuring high accuracy on real-world, white-background user uploads.
-
-### [Bulldozer Regression: Predicting the Sale Price of Bulldozers using Machine Learning](https://github.com/AkshatJ24/Bulldozer-Price-Prediction)
-* Engineered and trained a Random Forest Regressor model to predict bulldozer sale prices, achieving a low Root Mean Squared Log Error (RMSLE) of 0.2473.
-* Utilized RandomizedSearchCV for hyperparameter tuning and conducted feature importance analysis to identify key price drivers.
-* Validated the model's practical utility by making accurate predictions on custom, real-world data from July 2024.
+### [Sentinel AI: Behavioral Anomaly Detection](https://github.com/AkshatJ24/Sentinel-AI-SOC) | [Live Demo](https://akshat-sentinel-ai-soc.streamlit.app/)
+*Python, XGBoost, Isolation Forest, SHAP, Streamlit*
+* Built an anomaly detection pipeline synthesizing 66,282 access-log sessions across 250 entities and 7 attack types, engineering 10 leak-proof deviation features via a single chronological pass, and flagging threats with an Isolation Forest + XGBoost/SMOTE ensemble at a SOC-realistic top-1% alert budget.
+* Trained a multiclass XGBoost classifier achieving 97% attack-type accuracy across 7 classes despite extreme per-class imbalance (25–630 samples/class), using balanced class weighting instead of synthetic oversampling.
+* Built a SHAP-driven explainability layer translating per-alert feature attributions into natural-language summaries mapped to MITRE ATT&CK techniques for analyst-readable triage.
+* Designed a production-styled 7-page Streamlit SOC dashboard with severity-routed alert queues, per-session SHAP waterfall views, model health monitoring, and a dynamic 0.1–10% alert-budget control.
