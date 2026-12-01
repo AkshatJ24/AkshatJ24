@@ -110,8 +110,8 @@ AI/ML Engineer focused on building **evaluated, explainable, and production-read
 ### GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AkshatJ24&show_icons=true&theme=transparent&title_color=FF5A5F&icon_color=FF5A5F&text_color=8B949E&hide_border=true" alt="Akshat Jha GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkshatJ24&layout=compact&theme=transparent&title_color=FF5A5F&text_color=8B949E&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=AkshatJ24&show_icons=true&theme=transparent&title_color=FF5A5F&icon_color=FF5A5F&text_color=8B949E&hide_border=true" alt="Akshat Jha GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AkshatJ24&layout=compact&theme=transparent&title_color=FF5A5F&text_color=8B949E&hide_border=true" alt="Top Languages" />
 </div>
 
 ---
